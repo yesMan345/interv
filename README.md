@@ -1,3 +1,287 @@
+SPEAKER_12 [00:00.03 - 00:02.41]
+Lauschtert elo a kontrolléiert!
+
+SPEAKER_01 [00:03.52 - 00:04.10]
+Eent
+
+SPEAKER_12 [00:05.21 - 00:16.43]
+Gëschter huet de Pol am Gaart geschafft. Onglécklecherweis ass hien an en Harespelsnascht geroden an hien ass esou vill gepickt ginn, datt hien huet missten an d'Spidol goen.
+
+SPEAKER_01 [00:17.56 - 00:18.05]
+zwee.
+
+SPEAKER_12 [00:19.58 - 00:31.05]
+Lisa ass de Moie mam Auto an d'Stad gefuer. Hatt ass vun engem Hond op der Strooss ofgelenkt ginn a konnt net matzäit bremsen. E Potto stoung am Wee an hatt ass agerannt.
+
+SPEAKER_01 [00:32.26 - 00:32.84]
+Dräi
+
+SPEAKER_12 [00:33.90 - 00:50.50]
+Wéi de Jacques de Moien a seng Strooss ofbéie wollt, huet hien de Vëlosfuerer op der Vëlospist iwwersinn an him d'Virfaart geholl. Dobäi ass de Vëlosfuerer ugestouss ginn, hien ass op de Buedem gefall a war, obwuel hien e Kask unhat, e puer Minutte laang vu sech.
+
+SPEAKER_01 [00:51.84 - 00:52.81]
+Véier D'
+
+SPEAKER_12 [00:53.64 - 01:05.89]
+D'Julie huet e wichtege Message um Handy kritt, hatt huet natierlech op den Handy gekuckt an ass dobäi mam Kapp an d'Dier gerannt, hatt huet richteg d'Stäre gesinn an hat e puer Sekonne laang den Tommel.
+
+SPEAKER_01 [01:07.28 - 01:07.85]
+Fënnef.
+
+SPEAKER_12 [01:09.02 - 01:24.19]
+De Jos huet engem Kolleeg gehollef, e Bild opzehänken. Hien huet d'Bild ugehalen an de Kolleeg huet him mam Hummer op de Fanger geschloen. De Fanger huet geblutt an et huet immens wéigedoen. Si sinn allen zwee schwaachgefall.
+
+SPEAKER_03 [01:25.44 - 01:32.86]
+Lauschtert den Dialog. Wat fir Informatioune brauch de Mann vum 112? Notéiert véier Stéchwierder.
+
+SPEAKER_08 [01:33.97 - 01:36.15]
+Gudde Moien, hei ass den 112.
+
+SPEAKER_04 [01:36.24 - 01:42.06]
+Moien! Dir musst ganz séier kommen, wannechgelift. Meng Mamm läit hei um Buedem, dir musst séier kommen.
+
+SPEAKER_08 [01:42.24 - 01:48.87]
+Bleift elo mol ganz roueg, Madamm. Ech brauch fir d'éischt e puer Informatiounen. Wou sidd Dir? Wéi ass d'Adress?
+
+SPEAKER_04 [01:48.91 - 01:53.67]
+Ech si bei menger Mamm doheem, si wunnt zu Bruch bei mir an der Haaptstrooss op Nummer eelef.
+
+SPEAKER_08 [01:53.67 - 01:55.29]
+Wësst dir, wat geschitt ass?
+
+SPEAKER_04 [01:55.52 - 02:01.13]
+Majo, ech weess et net genee, mee hei leie Schierbelen um Buedem an een ale futtissen Hocker.
+
+SPEAKER_08 [02:01.20 - 02:04.23]
+Ass Är Mamm bei Bewosstsinn? Schwätzt si mat Iech?
+
+SPEAKER_04 [02:04.26 - 02:09.83]
+Nee, si ass fusseg. O mei, ech sinn su opgeriicht, ech weess guer net, wat ech maache soll.
+
+SPEAKER_08 [02:09.94 - 02:19.35]
+Berouegt Iech, Madamm, ech schécken Iech direkt e Samu an eng Ambulanz. Si sinn an ongeféier 15 Minutten do. Kënnt Dir mir nach Ären Numm soe wannechgelift?
+
+SPEAKER_04 [02:19.35 - 02:21.12]
+Mäin Numm ass Catherine Gloden.
+
+SPEAKER_08 [02:21.24 - 02:25.12]
+Gutt, Madamm Gloden, ech bleiwen nach e bësse mat Iech um Telefon.
+
+SPEAKER_03 [02:25.12 - 02:25.24]
+Kéier.
+
+SPEAKER_03 [02:26.51 - 02:34.50]
+Liest a lauschtert den Dialog nach eng Kéier. Komplettéiert den Text elo a vergläicht mat Äre Stéchwierder aus der Übung aacht.
+
+SPEAKER_08 [02:35.84 - 02:38.10]
+Gudde Moien, hei ass den 112.
+
+SPEAKER_04 [02:38.12 - 02:43.95]
+Moien, Dir musst ganz séier kommen, wannechgelift. Meng Mamm läit hei um Buedem, Dir musst séier kommen.
+
+SPEAKER_08 [02:44.12 - 02:49.98]
+Bleift elo mol ganz roueg, Madamm. Ech brauch fir d'éischt e puer Informatiounen. Wou sidd dir? Wéi ass
+
+SPEAKER_11 [02:49.97 - 02:50.65]
+d'Adress?
+
+SPEAKER_10 [02:55.84 - 03:00.37]
+si bei menger Mamm doheem. Si wunnt zu Bruch bei mech an der Haaptstrooss an d'Nummer eelef.
+
+SPEAKER_11 [03:00.53 - 03:02.01]
+Wësst Dir, wat geschitt ass?
+
+SPEAKER_10 [03:07.44 - 03:09.08]
+Majo, ech weess et net genee,
+
+SPEAKER_04 [03:09.26 - 03:09.72]
+mee
+
+SPEAKER_10 [03:09.71 - 03:09.98]
+hei
+
+SPEAKER_04 [03:09.98 - 03:10.03]
+Dénghéijéng.
+
+SPEAKER_10 [03:10.03 - 03:11.97]
+leie Schierbelen um Buedem Buedem an een ale
+
+SPEAKER_10 [03:12.03 - 03:12.96]
+futtissen Hocker.
+
+SPEAKER_08 [03:13.10 - 03:14.72]
+Ass Är Mamm bei Bewosstsinn?
+
+SPEAKER_11 [03:14.73 - 03:16.07]
+schwätzt si mat Iech?
+
+SPEAKER_10 [03:21.25 - 03:23.97]
+Nee, si ass fusseg. O mei, ech sinn
+
+SPEAKER_04 [03:23.97 - 03:26.78]
+su opgeriicht, ech weess guer net, wat ech maache soll.
+
+SPEAKER_08 [03:26.90 - 03:36.30]
+Berouegt Iech, Madamm, ech schécken Iech direkt e Samu an eng Ambulanz. Si sinn an ongeféier 15 Minutten do. Kënnt Dir mir nach Ären Numm soe wannechgelift?
+
+SPEAKER_04 [03:36.30 - 03:38.07]
+Mäin Numm ass Catherine Gloden.
+
+SPEAKER_08 [03:38.18 - 03:42.27]
+Gutt, Madamm Gloden, ech bleiwen nach e bësse mat Iech um Telefon.
+
+SPEAKER_03 [03:43.69 - 04:04.25]
+Lauschtert d'Zeienausso. Et ginn e puer Ënnerscheeder tëscht dem Zeitungsartikel an der Zeienausso. Notéiert se a vergläicht mat Ärem Noper. Här Bilo, Dir sidd e gudde Kolleeg a Mataarbechter vum Här Mais, deen de Mëtteg vun der Stee gefall ass. Kënnt Dir eis wannechgelift kuerz erklären, wéi Dir d'Situatioun erlieft hutt?
+
+SPEAKER_06 [04:04.36 - 04:48.26]
+Majo sécher, also mir ware grad dobäi, zesummen eng grouss Dunn unzesträichen, déi mir duerno un der Mauer befestege sollten. Hien hat déi grouss Rull nach am Grapp a wéi hien e Schratt no hanne gemaach huet, ass hien iwwert de Faarf eemer gefall. Et waren nëmme knapp zwee Meter, also guer net sou héich. De Pierre huet vu Péng gejaut an ech sinn natierlech direkt erofkucke gaang. Hie louch tëschent zwou Hecken a konnt guer net méi opstoen. Ech hu meng Jackett op hie geluecht an hunn direkt eng Ambulanz geruff. Hien hat e puer Schrummen am Gesiicht, eng grouss Wonn u senger Schëller an hien huet gesot, datt him dat riedst Been immens wéidoe géing. Zéng Minutte méi spéit war d'Ambulanz och schonn op der Plaz, si hunn hie kuerz ënnersicht an dunn direkt matgeholl.
+
+SPEAKER_03 [04:49.74 - 04:57.94]
+Lauschtert a liest den Dialog. Ënnersträicht déi indirekt Froen. Notéiert dem Polizist seng direkt Froen.
+
+SPEAKER_00 [04:58.94 - 05:10.06]
+Wat war dat eppes! De Pierre ass jo haut vun der Stee gefall, ee Gléck war et net ze vill schlëmm. Mee duerno ass d'Police komm an ech hu missen op all hir Froen äntweren.
+
+SPEAKER_09 [05:10.24 - 05:12.15]
+Wat hu se dech dann alles gefrot?
+
+SPEAKER_00 [05:12.24 - 05:22.58]
+Ma si wollte wëssen, wat mir grad gemaach hunn, wéi et geschitt ass. Si hunn och gefrot, ob hien d'Gläichgewicht verluer huet oder iwwer eppes gefall ass. Konns du hinnen
+
+SPEAKER_09 [05:22.58 - 05:22.74]
+dat
+
+SPEAKER_09 [05:22.78 - 05:23.38]
+der soen?
+
+SPEAKER_00 [05:23.61 - 05:34.49]
+Majo sécher, ech hunn et jo gesinn. An dunn hu si och nach gefrot, firwat de Pierre kee Kask unhat. Op enger Stee vun zwee Meter brauch een dach keen Helm.
+
+SPEAKER_09 [05:34.56 - 05:38.86]
+Dat sees du, et ass jo awer geféierlech, dat hues de jo haut gesinn.
+
+SPEAKER_00 [05:39.10 - 05:47.89]
+Jo, jo, an da wollte si jo och nach wëssen, ob hie vu sech war, wéi hien um Buedem louch, an ob hien Alkohol gedronk hat, also wierklech.
+
+SPEAKER_09 [05:48.21 - 05:51.66]
+Jo, drénkt dir dann net heiansdo e Béier iwwert dem Schaffen?
+
+SPEAKER_00 [05:51.68 - 06:04.29]
+Natierlech net, a wien d'Ambulanz geruff huet, dat wollte se och nach wëssen, an dunn hu se mech nach gefrot, wéi laang ech schonn do schaffen. Ech froe mech, wat dat mam Accident ze dinn huet.
+
+SPEAKER_03 [06:05.63 - 06:11.94]
+Lauschtert an äntwert op d'Froen. Vergläicht duerno mat Ärem Noper. Ech
+
+SPEAKER_12 [06:11.94 - 09:06.41]
+sinn d'Leonie Schmit, ech hu 36 Joer an ech sinn Aide-soignant vu Beruff. Et war schonn ëmmer mäin Dram, fir mat anere Mënschen ze schaffen an hinnen ze hëllefen. Ech schaffen elo zënter zwee Joer an engem grousse Spidol hei an der Stad. Virdrun hunn ech fënnef Joer an engem Altersheem geschafft. Dat war och ganz flott, mee et war leider net esou ofwiesslungsräich ewéi an der Klinik, och wa mäin Dag elo vill méi stresseg ass ewéi virdrun. Mäin Dag fänkt dacks scho moies um fënnef Auer un. Am Spidol schaffe mir op Schichten. D'Fréischicht hunn ech am léifsten, well ech da mëttes fräi hunn an eppes mat der Famill maache kann. Mäi Beruff ass immens villsäiteg. Moies maachen ech fir d'éischt den Tour op eisem Stack. Ech kontrolléieren d'Vitalwäerter vun eise Patienten, dat heescht ech moossen de Bluttdrock an de Bols. Bei verschiddene Patiente kontrolléieren ech och den Zocker. Vill Zäit, fir mat de Patienten ze schwätzen, bleift mir leider net. Dat war am Altersheem scho méi flott, well ech méi Kontakt mat de Leit hat. Duerno hëllefen ech de Patiente beim Opstoen a beim Un-oder Ausdoen. Dacks muss ech d'Patiente wäschen oder ech hëllefen hinnen, d'Zänn ze wäschen, sech anzecrèmen oder sech ze kämmen. Mir hëllefen de Leit bei allem, wat si net eleng maache kënnen. Mir mussen och mat hinnen op d'Toilette goen oder d'Wëndele wiesselen. Dat ass net esou flott, mee dat gehéiert och zur Aarbecht. Um zwielef Auer verdeelen ech d'Iessen um Stack. Heiansdo muss ech de Patienten och ziesse ginn an ech muss vill eeler Leit animéieren, fir genuch ze drénken an se un hir Medikamenter erënneren. Als Aide-soignante däerfe mir de Patiente selwer keng Medikamenter ginn, mee mir mussen awer oppassen, datt si hir Medikamenter, déi se vum Dokter verschriwwe kruten, reegelméisseg huelen. Am Spidol sinn och vill Leit, déi guer net méi opstoe kënnen. All zwou Stonne musse mir déi Leit anescht leeën, fir datt si net wond ginn. Dat ass immens ustrengend an owes hunn ech dacks de Réckwéi. Wann ech d'Patiente fir hir Operatioune preparéieren, da muss ech se raséieren a wäschen. Virun enger Operatioun sinn d'Patienten normalerweis immens opgereegt an ech probéieren da mat hinnen ze schwätzen an se e bëssen ze berouegen. Am Nomëtteg gi vill Patienten erëm entlooss. Da musse mir d'Better frësch opzéien an d'Kummer fir deen nächste Patient preparéieren. Ech sinn ëmmer frou, wann eng Persoun erëm heem goe kann. dat heescht, datt si erëm gesond ass an dacks kréie mir och Knippercher oder e klenge Kaddo als Merci fir eis Aarbecht.
+
+SPEAKER_03 [09:07.51 - 09:17.77]
+Lies d'Wierder an deene fënnef Këschten. Et handelt sech ëm heefeg Beruffskrankheeten. Lauschter d'Texter an nummeréiert Këschten an der richteger Reiefolleg.
+
+SPEAKER_05 [09:18.80 - 12:09.23]
+Eent. E groussen Deel vun de Beruffskrankheete si Krankheete vun der Haut. Dat kann zum Beispill en Eczema mat roude Plazen oder Plazen, déi bäisse sinn. Dacks si Leit betraff, déi an der Industrie schaffen a mat aggressive Chemikalien ze dinn hunn. Duerch de Kontakt mat dëse Chemikalien kënnen allergesch Reaktiounen entstoen. Mee och de stännege Kontakt mat Waasser oder See freiz d'Haut. Dofir ass de Risiko bei Coifferen oder beim Botzpersonal relativ héich. Preventiv soll een Händchen undoen an d'Haut gutt fleegen. 2. Wann een an der Fleesch oder engem medezinesche Labo schafft, dann ass de Risiko zimmlech héich, mat Kierperflëssegkeeten, wéi zum Beispill Blutt, a Kontakt ze kommen. Dobäi kann ee sech och mat enger Krankheet infizéieren, déi iwwer d'Blutt iwwerdroe gëtt, wéi Hepatitis oder HIV. Hei gëtt et dofir ganz streng Reegele fir d'Hygiène, wéi d'Hänn wäschen a se desinfizéieren. Och déi medezinesch Instrumenter musse steril sinn. Sprëtze soll een direkt nom Gebrauch entsuergen. Ausserdeem soll d'Personal sech mat Schutzkleedung, Händschen an Otemschutz schützen. 3. Op villen Aarbechtsplaze si spezifesche Stëbs oder cheemesch Stoffer an der Loft, déi een anotme kann. Dat kann zu Entzündungen, Allergien oder souguer Asthma féieren. Zu de Risiko-Beruffsgruppe gehéieren hei zum Beispill Bäcker, Lackéierer, Coiffeuren, mee och Leit, déi mat Planzen an Déieren ze dinn hunn. Et ass wichteg, datt op dësen Aarbechtsplaze gutt gelëft gëtt. Et kann een och eng Otemschutzmask undoen, fir net ze vill Stëbs anzeootmen. 4. Kaméidi mécht krank, dat ass laang gewosst. Stännege Kaméidi ass eng psychesch Belaaschtung a schiedegt och d'Gehéier. Op Schantecher oder an Industriehale kann et ganz haart sinn. Dee Kaméidi kann dozou féieren, datt een ëmmer manner gutt héiert. Et kann een och en Tinnitus kréien. Dat ass ee Päifen am Mouer, dat net méi ewechgeet. Op deenen Aarbechtsplaze soll ee seng Ouere gutt schützen. Fënnef Déi heefegst Beruffskrankheete sinn déi vun de Muskelen an dem Skelett. Ganz vill Beruffsgruppe sinn hei vu betraff. Dat kënnen engersäits Leit sinn, déi schwéier kierperlech musse schaffen, awer anerersäits och Leit, déi laang ëmmer déi selwecht Haltung anhuelen. Schwéier Hiewe belaascht d'Wirbelsäil. Laang virum Computersëtze kann se Réckwéi oder Verspanungen am Genéck féieren. Fir datt dat net geschitt, soll een d'Positioun dacks wiesselen. Ausserdeem kann een duerch Muskeltraining seng Muskulatur stäerken. Et kann och hëllefen, wann een um Büro am Stoe schafft. Et ass op jidde Fall wichteg, sech ëmmer richteg ze halen, egal wat ee mécht.
+
+SPEAKER_03 [12:10.31 - 12:21.06]
+Wat fir Krankheete si besonnesch heefeg bei de verschiddene Beruffer? Kuckt d'Kolonnen eent an zwee a maacht Feiler. Lauschter d'Texter nach eng Kéier a kontrolléiert.
+
+SPEAKER_05 [12:22.19 - 12:48.97]
+Op villen Aarbechtsplaze si spezifesche Stëbs oder cheemesch Stoffer an der Loft, déi een anotme kann. Dat kann zu Entzündungen, Allergien oder esouguer Asthma féieren. Zu de Risikoberuffsgruppe gehéieren hei zum Beispill Bäcker, Lackéierer, Coiffeuren, mee och Leit, déi mat Planzen an Déieren ze dinn hunn. Et ass wichteg, datt op dësen Aarbechtsplaze gutt gelëft gëtt. Et kann een och eng Otemschutzmask undoen, fir net ze vill
+
+SPEAKER_11 [12:48.97 - 12:50.16]
+Stëbs anzeootmen.
+
+SPEAKER_11 [12:54.29 - 12:55.03]
+Déi heefegst
+
+SPEAKER_05 [12:55.03 - 13:32.97]
+Beruffskrankheete sinn déi vun de Muskelen an dem Skelett. Ganz vill Beruffsgruppe sinn hei vu betraff. Dat kënnen engersäits Leit sinn, déi schwéier kierperlech musse schaffen, awer anerersäits och Leit, déi laang ëmmer déi selwecht Haltung anhuelen. Schwéier Hiewe belaascht d'Wirbelsäil. Laang virum Computer sëtze kann se Réckwéi oder Verspanungen am Genéck féieren. Fir datt dat net geschitt, soll een d'Positioun dacks wiesselen. Ausserdeem kann een duerch Muskeltraining seng Muskulatur stäerken. Et kann och hëllefen, wann een um Büro am Stoe schafft. Et ass op jidde Fall wichteg, sech ëmmer richteg ze
+
+SPEAKER_11 [13:32.97 - 13:34.79]
+halen, egal wat ee mécht.
+
+SPEAKER_11 [13:38.84 - 13:40.04]
+E groussen Deel vun de
+
+SPEAKER_05 [13:40.04 - 14:09.97]
+Beruffskrankheete si Krankheete vun der Haut. Dat kann zum Beispill en Eczema mat roude Plazen oder Plazen, déi bäisse sinn. Dacks si Leit betraff, déi an der Industrie schaffen a mat aggressive Chemikalien ze dinn hunn. Duerch de Kontakt mat dëse Chemikalien kënnen allergesch Reaktiounen entstoen, mee och de stännege Kontakt mat Waasser oder See freiz d'Haut. Dofir ass de Risiko bei Coifferen oder beim Botzpersonal relativ héich. Preventiv soll een Händchen undoen an d'Haut
+
+SPEAKER_11 [14:09.97 - 14:10.83]
+gutt fleegen.
+
+SPEAKER_11 [14:14.87 - 14:16.03]
+Kaméidi mécht krank,
+
+SPEAKER_05 [14:16.07 - 14:39.40]
+dat ass laang gewosst. Stännege Kaméidi ass eng psychesch Belaaschtung a schiedegt och d'Gehéier. Op Schanteger oder an Industriehale kann et ganz haart sinn. Dee Kaméidi kann dozou féieren, datt een ëmmer manner gutt héiert. Et kann een och en Tinnitus kréien. Dat ass ee Päifen am Mouer, dat net méi ewechgeet. Op deenen Aarbechtsplaze soll ee seng Ouere gutt schützen.
+
+SPEAKER_05 [14:43.47 - 15:16.06]
+Wann een an der Fleesch oder eng medezinesche Labo schafft, dann ass de Risiko zimmlech héich, mat Kierperflëssegkeeten, wéi zum Beispill Blutt, a Kontakt ze kommen. Dobäi kann een sech och mat enger Krankheet infizéieren, déi iwwer d'Blutt iwwerdroe gëtt, wéi Hepatitis oder HIV. Hei gëtt et dofir ganz streng Reegele fir d'Hygiène, wéi d'Hänn wäschen a se desinfizéieren. Och déi medezinesch Instrumenter musse steril sinn. Sprëtze soll een direkt nom Gebrauch entsuergen. Ausserdeem soll d'Personal sech mat Schutzkleedung, Händchen an Otemschutz schützen.
+
+SPEAKER_03 [15:17.39 - 15:23.70]
+Lies den Dialog a komplettéiert d'Expressiounen. Lauschter duerno a kontrolléiert.
+
+SPEAKER_04 [15:24.95 - 15:28.04]
+A wat ass da mat dir lass? Firwat kräichs du? De
+
+SPEAKER_02 [15:28.04 - 15:42.03]
+Poli huet mir d'Häerz gebrach. O, wat ass da geschitt? Ech hu gemengt, dir wäert iwwer béid Ouere verléift. Ech och, mee hie weist mir schonn zënter zwee Deeg déi kal Schëller. Ech zerbrieche mer de Kapp, wat hien huet. Vläicht huet eng aner Fra
+
+SPEAKER_04 [15:42.03 - 15:50.07]
+him de Kapp verdréint. Hien huet dach vill vun där neier Aarbechtskolleegin do geschwat. Den Numm läit mer op der Zong, mee ech fannen e grad
+
+SPEAKER_04 [15:50.06 - 15:50.62]
+net.
+
+SPEAKER_02 [15:50.66 - 16:25.87]
+Ah jo, dat! Ech mengen, do trëffs du den Nol op de Kapp. Heiansdo soen ech mir, hien ass einfach nach gréng hannert den Oueren. Vläicht muss du him mol op den Zäunt fillen. Jo, also ech huelen elo kee Blat méi virun de Mond. Muer schwätzen ech mat him, mee ech muss him bestëmmt alles aus der Nues zéien. Richteg sou, du solls de Bak net halen. Sou eng Geschicht soll een net op d'Liichtschëller huelen. Hie suckelt sech bestëmmt eng Erklärung aus de Fangeren. Ech kréien en décken Hals, wann ech drun denken. Mee muer soen ech him meng Meenung. Da kann hie sech dat hannert d'Ouere schreiwen.
+
+SPEAKER_04 [16:25.91 - 16:29.97]
+Sou, elo spëtzt du mol deng Oueren a lauschter mir mol gutt no. De
+
+SPEAKER_02 [16:29.97 - 16:42.73]
+Poli ass net dee Richtege fir dech. Jo, du hues Recht, ech huele besser d'Féiss an de Grapp. Richteg, schlo der deen aus dem Kapp an da kënns de mol nees op d'Been. Gutt, datt ech Frënn hunn, déi mir ënnert d'Äerm gräifen a mir hëllefen.
+
+SPEAKER_03 [16:42.73 - 16:53.07]
+Dofir si Frënn do. An de Poli? Vergiess de Poli. Lauschter d'Noriichten. Notéiert, wéi vill verschidden Noriichten dir pro Rubrik héiert.
+
+SPEAKER_01 [16:54.72 - 19:03.19]
+Gudde Moien, hei den Iwwerbléck vun den Noriichte vum Dag. D'Regierung steet nach ëmmer net. Déi dräi Parteie kommen déi nächst Woch nach eng Kéier fir weider Koalitiounsverhandlungen am Ausseministère zesummen. Enn September louch de Chômage do zu Lëtzebuerg bei 5,1 Prozent. Domat waren 0,35 Prozent méi niddereg wéi am August. Am Oktober gëtt mat méi engem héijen Taux gerechent. Gëschter Owend ass am Stater Park en eeleren Här vun e puer Jugendlechen iwwerfall ginn. Hie krut säin Handy a Sue geklaut. D'Zeie soll ee sech bei der Police mellen. Tëschent Stengefort a Mamer koum et de Moien am Beruffstrafik zu engem schwéieren Accident tëschent engem Auto an engem Camion. Déi Rietsspuer war komplett blockéiert an et huet bis an d'Belsch zeréckgestaut. Op der UNO-Vollversammlung zu New York huet den amerikanesche President ze verstoe ginn, datt d'USA net bereet wieren, nach weider Kompromësser bei de Verhandlungen zum Klimaschutz anzegoen. De franséische President Marchand ass op enger Auslandsrees an Italien a gesäit do säin Homolog. An de Gespréicher geet et haaptsächlech ëm déi bilateral Relatiounen tëschent deenen zwee Länner. Zu London koume bei engem Feier op d'mannst véier Leit ëm d'Liewen. Iwwer 30 Persoune goufe schwéier verletzt. D'Feier ass nuets an engem Héichhaus ausgebrach. Firwat ass nach net gewosst. D'Première vum neie Superjam-Film war e risege Succès. D'Produzenter rechne mat enger Rekordzuel un Entrée fir déi éischt Woch. Gëschter war et e Vernissage vun der drëtter Konschtbiennale. Wéi all zwee Joer ginn hei originell an eenzegaarteg Wierker vu Kënschtler aus der Groussregioun am prestigiéise Kader vum fréieren Arbeetsgebai op der Gare gewisen. D'Ausstellung ass nach bis e Sonndeg den Owend op. Am Football ass dem FC 93 Lëtzebuerg d'Sensatioun gelongen. Virun 8000 Zuschauer hu si am Stadion zwee zu null géint den Tabelleleader aus der Europa League, den FC Portlandia, gewonnen. Am ATP-Tournéier zu Mailand huet d'Marie Minelli an dräi Sätz géint hir spuenesch Géignereen, d'Carmen Santos, gewonnen. Si steet domat an der Finall, déi e Samschde gespillt gëtt.
+
+SPEAKER_03 [19:04.28 - 19:09.61]
+Lauschtert déi dräi fir déi Vären nach eng Kéier. Notéier d'Detailer a Stéchwierder.
+
+SPEAKER_01 [19:10.70 - 19:48.47]
+Eent. Geschter Owend ass am Stater Park en eeleren Här vun e puer Jugendlechen iwwerfall ginn. Hie krut säin Handy a Sue geklaut. D'Zeie soll ee sech bei der Police mellen. zwee Tëschent Stengefort a Mamer koum et de Moien am Beruffstrafik zu engem schwéieren Accident tëschent engem Auto an engem Camion. Déi riets Spuer war komplett blockéiert an et huet bis an d'Belsch zeréckgestaut. Dräi. Zu London koume bei engem Feier op d'mannst véier Leit ëm d'Liewen. Iwwer 30 Persoune goufe schwéier verletzt. D'Feier ass nuets an engem Héichhaus ausgebrach. Firwat ass nach net gewosst?
+
+SPEAKER_03 [19:49.52 - 19:55.96]
+Liest a lauschtert elo de ganzen Interview an ënnersträicht déi zentral Informatiounen an den Äntwerten.
+
+SPEAKER_07 [19:57.11 - 20:16.48]
+Här Jos Klein schafft an der Zentral vum Noutrof 112. An eisem Interview schwätzt hien iwwert de CGDIS an d'Reform vun de Rettungsdéngschter. Här Klein, am Joer 2018 ass jo dee ganze System vun de Rettungsdéngschter hei zu Lëtzebuerg reforméiert ginn. Kënnt Dir eis déi grouss Zich vun dëser Reform e bëssen erklären an eis soen, wéi Dir dës Changementer fannt?
+
+SPEAKER_05 [20:16.67 - 21:10.58]
+Jo, natierlech, dat war eng ganz grouss Reform, mee ech probéieren, mech kuerz ze faassen. Also, engersäits sinn 2018 all d'Rettungsdéngschter vu Lëtzebuerg ënnert dem CGDIS zesummegeschloss ginn, dat heescht d'Protection civile, d'Fräiwëlleg Pompjeeën, d'Stater Beruffspompjeeën, d'Fluchhaffepompjeeën an de Samu. Anerersäits gëtt et vun Enn 2020 u mam CNIS zu Gaasbrech endlech ee grousse Site, wou déi wichteg Elementer vum Rettungswieser regruppéiert sinn. Do sinn elo zum Beispill d'Bruffspompjeeën, d'Zentral vum 112 an och d'Administratioun an d'Formatiounszenteren. Fréier waren all déi Strukturen op verschiddene Plazen am Land. Dat war schwiereg fir d'Kommunikatioun ënnereneen. Elo, wou alles ënner engem Daach ass, ass dat méi einfach. An den administrativen Opwand ass och net méi esou héich wéi virdrun.
+
+SPEAKER_07 [21:11.04 - 21:16.14]
+Kënnt Dir wannech géift e bëssen drop agoen, wat déi wichtegst Missiounen a Responsabilitéite vum CGD s sinn?
+
+SPEAKER_05 [21:16.54 - 21:56.60]
+ass schwéier ze soen, wat déi wichtegst Missioune sinn, well et ëmmer drëm geet, fir Liewen ze retten. An deem Sënn si se natierlech all wichteg. Ech géing soen, d'Haaptmissioun vum CGDIS ass, Mënschen an engem Noutfall zu Lëtzebuerg ze hëllefen, e Feier läschen, bei engem Accident hëllefen, Leit medezinesch versuergen an an d'Spidol bréngen an esou weider. Mir hëllefen awer net nëmmen zu Lëtzebuerg. Ma mir hëllefen zum Beispill och bei Katastrophen am Ausland. Preventioun a Formatioun sinn och wichteg. Et ass ëmmer besser, wann et guer net zu engem schroen Noutfall kënnt. Dofir mussen d'Leit wëssen, wéi si sech schützen oder op d'mannst dat Schlëmmst verhënnere kënnen.
+
+SPEAKER_07 [21:56.91 - 22:09.48]
+Fall wou dann awer emol e seriöen Noutfall antrëtt, kennt jiddereen d'Telefonsnummer vum Noutruff, den 112. Dat kréien d'Kanner scho vu klengem un an der Schoul gesot an a ganz Europa gëllt déi selwecht Telefonsnummer. Gëtt s'och vill benotzt?
+
+SPEAKER_05 [22:09.75 - 22:47.67]
+O jo, an der Moyenne kréie mir dausendvéierhonnerteenasiechzeg Telefonne pro Dag eran. Eng Ekipp vun op d'mannst véier Leit hëlt permanent Noutriww entgéint. All Uruff gëtt enregistréiert an da gëtt den Alarm ausgeléist, wann et muss sinn an de richteg Rettungsdéngschter ginn erausgeschéckt. Pro Dag ginn esou knapp 200 Interventioune gemaach. Et handelt sech jo net ëmmer ëm Noutfäll, wann d'Leit op den 112 uruffen. Et ginn der och, déi just wësse wëllen, wat fir Dokteren, Apdikten oder Spidéiler Déngscht hunn oder wéi ee sech fir en 1. Hëllefscours aschreiwe kann. Dofir ass den Noutruff 112 awer net geduecht.
+
+SPEAKER_07 [22:48.00 - 22:57.37]
+De CGDIS organiséiert gratis Éischt-Hëllef -Coursen op Lëtzebuergesch, Däitsch, Franséisch an Englesch iwwer d'ganzt Joer an am ganze Land. Firwat gëtt esou vill Wäert op déi Coursë geluecht?
+
+SPEAKER_05 [22:57.59 - 23:29.80]
+All Dag geschéie schlëmm Accidenter. An esou enger Situatioun ass et wichteg, fir séier a richteg ze handelen. Jidderee soll dat kënnen. Dofir bidde mir vill Coursen op verschiddene Plazen un, zu verschiddenen Zäiten an a verschiddene Sproochen. An dëse Coursen léiert een, wéi een sech bei engem Accident richteg verhält a wéi een e Verletzte richteg versuergt, bis e Rettungsdéngscht do ass. D'Coursen dauere 16 Stonnen an zum Schluss ass en Test. Wann een dee packt, da kritt een en Diplom, dee fënnef Joer gülteg ass.
+
+
+
 https://www.youtube.com/watch?v=mU8WKII1gpk&t=941s
 1. Java & Multithreading
 1. Can you introduce yourself and briefly describe your recent project?
